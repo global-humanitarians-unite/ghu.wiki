@@ -4,36 +4,36 @@ In Tag Flow, we are going to be having one main branch that will represent the l
 
 ## Adding Changes
 
-When you need to make a new change,  branch off of master a new **feature/** branch.
+When you need to make a new change,  branch off of master a new `feature/` branch.
 
 **IMMEDIATELY push that branch to Github.** All members of the team have to see that this issue is being worked on.
 
-Something like **feature/bugfix-database-not-updating** or some such.
+Something like `feature/bugfix-database-not-updating` or some such.
 
-The **feature/** branches will always be one of the following types:
+The `feature/` branches will always be one of the following types:
 
-    **feature/feature-...**
-    **feature/bugfix-...**
-    **feature/idea-...**
+    feature/feature-...
+    feature/bugfix-...
+    feature/idea-...
 
-**feature/feature** branches are for adding a new functionality to the project
+`feature/feature` branches are for adding a new functionality to the project
 
-**feature/bugfix** branches are for modifying an existing feature, either because something is not working as intended or there is a problem with its design.
+`feature/bugfix` branches are for modifying an existing feature, either because something is not working as intended or there is a problem with its design.
 
-**feature/idea** branches are for experimentation! If you want to refactor some code to make it more readable, want to test out a concept for a new feature, just want to put in something cool, don't be afraid to put in a few of these! They will all be reviewed later on, to see if they can be put into a release.
+`feature/idea` branches are for experimentation! If you want to refactor some code to make it more readable, want to test out a concept for a new feature, just want to put in something cool, don't be afraid to put in a few of these! They will all be reviewed later on, to see if they can be put into a release.
 
 ## Finishing Changes
 
-When you are finished with your **feature/** branch, do the following:
+When you are finished with your `feature/` branch, do the following:
 
 1. **Pull** the latest version of master from the repository.
 
 2. **Rebase** your feature branch to master and solve any conflicts using:
 
-`git rebase master <branch>`
+        git rebase master <branch>
 
 3. Submit a **Pull Request** to merge your branch onto master
 
-4. If the pull request is approved, View the Pull Request and Select **Rebase and Merge**
+4. If the pull request is approved, view the Pull Request, select **Rebase and Merge**, and then choose **Delete Branch**
 
 5. If the pull request is not approved, and additional changes are requested, continue to work on your code and post an update message.
