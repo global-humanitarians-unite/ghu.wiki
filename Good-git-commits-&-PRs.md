@@ -9,6 +9,7 @@ Version control systems exist to hold history, which sounds great, but there's a
  4. **Write descriptive commit messages**   
     * Begin your commit with a 50-character summary, prefixed as needed with a `section:` describing the area changed.
     * Speak in imperative sentences, as if you're directing the codebase, like "Execute X" or "Add module Y", **not** "Made code execute X" or "Added module Y."
+    * After the summary and a blank line, explain your changes and the need for them
     * Wrap the body of the commit at 72 columns
     * Template ([by Tim Pope][1]):
 
