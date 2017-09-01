@@ -1,10 +1,10 @@
 For this project, we are going to be using a branching structure similar to Git Flow, but is easier to work with, as it keeps the history more organized and has more clear-cut policies. It doesn't have a name, but one that the author was considering was Tag-Flow, so we are now going to be referring to it as Tag Flow.
 
-In Tag Flow, we are going to be having one main branch that will represent the latest developmental phase: **master**
+In Tag Flow, we are going to be having one main branch that will represent the latest developmental phase: **develop**
 
 ## Adding Changes
 
-When you need to make a new change,  branch off of master a new `feature/` branch.
+When you need to make a new change,  branch off of develop a new `feature/` branch.
 
 **IMMEDIATELY push that branch to Github.** All members of the team have to see that this issue is being worked on.
 
@@ -26,14 +26,16 @@ The `feature/` branches will always be one of the following types:
 
 When you are finished with your `feature/` branch, do the following:
 
-1. **Pull** the latest version of master from the repository.
+1. **Pull** the latest version of develop from the repository.
 
-2. **Rebase** your feature branch to master and solve any conflicts using:
+2. **Rebase** your feature branch to develop and solve any conflicts using:
 
-        git rebase master <branch>
+        git rebase develop <branch>
 
-3. Submit a **Pull Request** to merge your branch onto master
+3. Submit a **Pull Request** to merge your branch onto develop
 
 4. If the pull request is approved, view the Pull Request, select **Rebase and Merge**, and then choose **Delete Branch**
 
 5. If the pull request is not approved, and additional changes are requested, continue to work on your code and post an update message.
+
+Other than **develop**, we also have the branch **master**.  master is used merely as a pointer to which version our deployment system will publish to globalhumanitariansunite.org.  It is to be Fast-forwarded whenever a new release is completed and approved for deployment.
