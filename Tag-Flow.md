@@ -38,4 +38,26 @@ When you are finished with your `feature/` branch, do the following:
 
 5. If the pull request is not approved, and additional changes are requested, continue to work on your code and post an update message.
 
+## Creating a Release
+
 Other than **develop**, we also have the branch **master**.  master is used merely as a pointer to which version our deployment system will publish to globalhumanitariansunite.org.  It is to be Fast-forwarded whenever a new release is completed and approved for deployment.
+
+Now, Releases are to be marked with **Tags**.  The reason this process is named Tag Flow is because Tags can be used to indicate deployed versions.
+
+When a new release is completed, it will be marked with a Tag like **2.0.1** or some such. Then, master is fast-forwarded to the most current release.
+
+## Emergencies and Hotfixes
+
+should some work get done on master, and it is found that a bug in your latest release needs to be corrected ASAP, do the following:
+
+A new branch will be created on the commit where the latest release is.  (Tagged and marked with the branch **master**)
+
+Call this branch a **hotfix**
+The name will be marked with a version update.  For instance, if the latest release is **2.0.1**, the hotfix will be named **hotfix/2.0.2**
+
+The sub-version number has increased to indicate the new updated release that will result from the hotfix.
+
+### Finishing a Hotfix
+
+When a hotfix is finished, we **DO NOT REBASE IT ON DEVELOP**
+Develop will have work for the next release, so we would not want unfinished work showing up in our current release.  Thus, the last point in the hotfix will be pointed to by master.  Then, it will be merged normally onto develop.
